@@ -14,7 +14,7 @@ export default {
     },
     extend: {
       fontFamily: {
-        heading: ['"Playfair Display"', 'serif'],
+        heading: ['"Playfair Display"', '"Noto Sans Bengali"', 'serif'],
         body: ['"DM Sans"', '"Noto Sans Bengali"', 'sans-serif'],
         bengali: ['"Noto Sans Bengali"', 'sans-serif'],
       },
