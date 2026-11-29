@@ -1,6 +1,7 @@
 import { useLanguage } from '@/contexts/LanguageContext';
 import { Facebook, Mail, MessageCircle, Phone } from 'lucide-react';
 import { EMAIL, FACEBOOK_URL, OFFICES, PHONE_DISPLAY, PHONE_TEL, whatsappUrl } from '@/lib/contact';
+import Flag from '@/components/Flag';
 
 const Footer = () => {
   const { lang, t } = useLanguage();
@@ -50,7 +51,10 @@ const Footer = () => {
           <ul className="space-y-4 text-sm">
             {OFFICES.map(o => (
               <li key={o.address}>
-                <p className="font-medium text-white">{o.city[lang]}</p>
+                <p className="flex items-center gap-2 font-medium text-white">
+                  <Flag code={o.country} />
+                  {o.city[lang]}
+                </p>
                 <p>{o.address}</p>
               </li>
             ))}

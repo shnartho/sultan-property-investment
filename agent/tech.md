@@ -5,6 +5,7 @@
 - Vite 5 + React 18 + TypeScript (SWC plugin `@vitejs/plugin-react-swc`)
 - Tailwind CSS 3 with shadcn/ui primitives in `src/components/ui/` (mostly unused, generated)
 - `lucide-react` for icons
+- `country-flag-icons` for SVG country flags (emoji flags render as letters on Windows, so never use them)
 - `react-router-dom` (only `/` and a 404 page)
 - Vitest + Testing Library (`src/test/`)
 - Path alias: `@` points to `src/`
@@ -42,12 +43,15 @@ src/
   App.tsx                  Providers + router
   pages/Index.tsx          Assembles the landing page sections (order below)
   contexts/LanguageContext.tsx   lang state ('bn' default), toggleLang, t(bn, en); sets <html lang>
-  lib/contact.ts           Phone, WhatsApp URL builder, email, Facebook, offices
+  lib/contact.ts           Phone, WhatsApp URL builder, email, Facebook, offices (with country code)
+  lib/countries.ts         Countries shown in the flag strip (code + bn/en names)
   lib/utils.ts             cn() class merge helper
   components/
     SectionHeader.tsx      Shared eyebrow + title + optional subtitle (dark variant)
+    Flag.tsx               <Flag code="PT" /> SVG flag; add new codes to its FLAGS map
     Navbar.tsx             Sticky white header, anchor links, EN/বাং toggle, consultation CTA
     HeroSection.tsx        Headline, highlights, 2 CTAs, 4 stats, background hero-bg.jpg
+    ClientCountriesStrip.tsx  "Trusted by clients in" flag strip under the hero
     ServicesSection.tsx    6 service cards (#services)
     LeaseDealSection.tsx   Portugal land "Hot deal" (#lease)
     ConsultantSection.tsx  Shahadat Nayem spotlight + free consultation CTA (#consultation)
@@ -55,7 +59,7 @@ src/
     PropertiesSection.tsx  Property cards with Enquire buttons (#properties)
     AboutSection.tsx       "Why us" 6-item grid (#why-us)
     TeamSection.tsx        Team grid (#team)
-    TestimonialsSection.tsx  (#testimonials)
+    TestimonialsSection.tsx  Service tag + flag per client (#testimonials)
     ContactSection.tsx     Final CTA band (#contact)
     Footer.tsx             Brand, contacts, offices, copyright (auto year)
     WhatsAppButton.tsx     Floating WhatsApp button
@@ -69,7 +73,7 @@ src/
 
 ## Page order (`src/pages/Index.tsx`)
 
-Navbar, Hero, Services, Lease deal, Consultant, How it works, Properties, Why us, Team, Testimonials, Contact CTA, Footer, floating WhatsApp button.
+Navbar, Hero, Client countries strip, Services, Lease deal, Consultant, How it works, Properties, Why us, Team, Testimonials, Contact CTA, Footer, floating WhatsApp button.
 
 When adding a section: give it an `id`, add `scroll-mt-16` (the sticky navbar is 64px tall), use `SectionHeader`, and add a navbar link only if it is a primary destination.
 

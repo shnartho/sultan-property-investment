@@ -8,10 +8,12 @@ export const whatsappUrl = (message?: string) =>
 
 export const OFFICES = [
   {
+    country: 'BD' as const,
     city: { bn: 'ঢাকা', en: 'Dhaka' },
     address: '18/A Baburpara, Uttarkhan, Dhaka-1230, Bangladesh',
   },
   {
+    country: 'PT' as const,
     city: { bn: 'লিসবন', en: 'Lisbon' },
     address: 'Rua Velas Torres 22, Lisbon, Portugal',
   },

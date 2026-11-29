@@ -75,4 +75,12 @@ The images are crops of sales flyers (`src/assets/property-*-card.jpg`). Real, t
 
 ## Testimonials
 
-Abdul Karim (London, UK), Rasheda Begum (New York, USA), Foysal Ahmed (Dubai, UAE).
+Each card shows a service tag and a country flag:
+
+- Mahmudul Hasan (Lisbon, Portugal): leased land near Lisbon. Tag: Land lease.
+- Tanvir Ahmed (Warsaw, Poland): consultation on Bitcoin and gold investment. Tag: Investment consultation.
+- Rasheda Begum (New York, USA): bought an apartment in Dhaka from abroad. Tag: Property purchase.
+
+## International presence
+
+A flag strip under the hero ("Trusted by clients in") lists Bangladesh, Portugal, United Kingdom, Poland, USA and UAE. The list lives in `src/lib/countries.ts`; add a country there and register its flag in `src/components/Flag.tsx`.
