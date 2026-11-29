@@ -19,7 +19,7 @@ const Footer = () => {
           <p lang="en" className="font-heading text-xl font-bold tracking-wide text-white">SULTAN</p>
           <p lang="en" className="text-[11px] font-medium uppercase tracking-[0.18em] text-gold-light">Property &amp; Investment</p>
           <p className="mt-4 max-w-xs text-sm">
-            {t('প্রবাসীদের জন্য নিরাপদ প্রপার্টি বিনিয়োগ।', 'Secure property investment for expatriates.')}
+            {t('প্রবাসীদের জন্য প্রপার্টি, বিনিয়োগ ও পেশাদার পরামর্শ।', 'Property, investment and professional advice for expatriates.')}
           </p>
         </div>
 

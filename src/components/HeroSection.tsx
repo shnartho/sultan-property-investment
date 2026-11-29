@@ -7,9 +7,9 @@ const HeroSection = () => {
   const { t } = useLanguage();
 
   const highlights = [
-    t('আইনি যাচাইকৃত প্রপার্টি', 'Legally verified properties'),
-    t('বছরে ৮–১২% রিটার্ন', '8–12% annual returns'),
-    t('সম্পূর্ণ ব্যবস্থাপনা', 'Fully managed for you'),
+    t('প্রপার্টি ও জমি লিজ', 'Property & land leasing'),
+    t('স্বর্ণ, কমোডিটি ও ইনডেক্স', 'Gold, commodities & indices'),
+    t('প্রথম পরামর্শ ফ্রি', 'First consultation free'),
   ];
 
   const stats = [
@@ -27,21 +27,21 @@ const HeroSection = () => {
       <div className="relative container flex min-h-[calc(100vh-4rem)] flex-col justify-center pt-16 pb-10">
         <div className="max-w-2xl">
           <p className="mb-5 text-xs font-semibold uppercase tracking-[0.25em] text-gold-light animate-fade-in-up">
-            {t('প্রবাসীদের জন্য প্রপার্টি বিনিয়োগ', 'Property investment for expatriates')}
+            {t('প্রবাসীদের জন্য প্রপার্টি ও বিনিয়োগ', 'Property & investment for expatriates')}
           </p>
           <h1
             className="text-4xl md:text-5xl lg:text-6xl font-heading font-bold leading-[1.15] text-white animate-fade-in-up"
             style={{ animationDelay: '0.1s' }}
           >
-            {t('বিদেশ থেকেই বাংলাদেশে নিরাপদে প্রপার্টি কিনুন', 'Own property in Bangladesh, from anywhere')}
+            {t('যেখানেই থাকুন, নিরাপদে বিনিয়োগ করুন', 'Invest with confidence, wherever you live')}
           </h1>
           <p
             className="mt-6 max-w-xl text-lg text-white/75 animate-fade-in-up"
             style={{ animationDelay: '0.2s' }}
           >
             {t(
-              'নির্বাচন, আইনি যাচাই, ভাড়া আদায় ও রক্ষণাবেক্ষণ — সব আমরা করি।',
-              'We handle selection, legal checks, rent collection and maintenance.'
+              'বাংলাদেশ ও বিদেশে প্রপার্টি, স্বর্ণ ও কমোডিটি, সাথে পেশাদার পরামর্শ।',
+              'Property, gold and commodities in Bangladesh and abroad, with expert advice.'
             )}
           </p>
 
@@ -65,10 +65,10 @@ const HeroSection = () => {
               <ArrowRight className="h-4 w-4" />
             </a>
             <a
-              href="#properties"
+              href="#lease"
               className="inline-flex items-center justify-center rounded-md border border-white/30 px-7 py-3.5 font-semibold text-white hover:bg-white/10 transition"
             >
-              {t('প্রপার্টি দেখুন', 'View properties')}
+              {t('হট লিজ অফার দেখুন', 'See hot lease deal')}
             </a>
           </div>
         </div>

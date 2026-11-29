@@ -24,7 +24,7 @@ const AboutSection = () => {
     {
       icon: Globe2,
       title: t('যেকোনো দেশ থেকে', 'Invest from abroad'),
-      desc: t('দেশে না ফিরেই সম্পূর্ণ প্রক্রিয়া।', 'No need to travel to Bangladesh.'),
+      desc: t('বাংলাদেশ ও বিদেশে, যেকোনো দেশ থেকে।', 'In Bangladesh and abroad, from anywhere.'),
     },
     {
       icon: Wrench,

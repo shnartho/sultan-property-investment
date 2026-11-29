@@ -13,7 +13,7 @@ const ContactSection = () => {
             {t('বিনিয়োগ শুরু করতে প্রস্তুত?', 'Ready to start investing?')}
           </h2>
           <p className="mx-auto mt-4 max-w-xl text-white/70">
-            {t('বিনামূল্যে পরামর্শের জন্য আজই যোগাযোগ করুন।', 'Talk to our team today — the first consultation is free.')}
+            {t('বিনামূল্যে পরামর্শের জন্য আজই যোগাযোগ করুন।', 'Talk to our team today. The first consultation is free.')}
           </p>
           <div className="mt-8 flex flex-col sm:flex-row justify-center gap-3">
             <a

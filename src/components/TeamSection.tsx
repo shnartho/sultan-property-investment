@@ -5,10 +5,10 @@ const TeamSection = () => {
   const { t } = useLanguage();
 
   const team = [
+    { name: t('শাহাদাত নাঈম', 'Shahadat Nayem'), role: t('প্রধান নির্বাহী কর্মকর্তা', 'Chief Executive Officer'), image: '/team/CTO.jpg' },
     { name: t('রক্সি পাটোয়ারী', 'Roxy Patwary'), role: t('প্রধান পরিচালনা কর্মকর্তা', 'Chief Operating Officer'), image: '/team/COO.jpg' },
     { name: t('মো. রিয়াজ মাহমুদ', 'Md. Riaz Mahmud'), role: t('প্রধান অর্থ কর্মকর্তা', 'Chief Financial Officer'), image: '/team/CFO.jpg' },
     { name: t('কামরুল হাসান শাকিল', 'Kamrul Hasan Shakil'), role: t('প্রধান আইন কর্মকর্তা', 'Chief Legal Officer'), image: '/team/CLO.jpg' },
-    { name: t('শাহাদাত নাঈম', 'Shahadat Nayem'), role: t('প্রধান প্রযুক্তি কর্মকর্তা', 'Chief Technology Officer'), image: '/team/CTO.jpg' },
   ];
 
   return (

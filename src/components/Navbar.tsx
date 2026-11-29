@@ -18,9 +18,10 @@ const Navbar = () => {
   }, []);
 
   const links = [
-    { href: '#how-it-works', label: t('কীভাবে কাজ করে', 'How It Works') },
+    { href: '#services', label: t('সেবা', 'Services') },
+    { href: '#lease', label: t('লিজ অফার', 'Lease Deal') },
+    { href: '#consultation', label: t('পরামর্শ', 'Consultation') },
     { href: '#properties', label: t('প্রপার্টি', 'Properties') },
-    { href: '#why-us', label: t('কেন আমরা', 'Why Us') },
     { href: '#team', label: t('টিম', 'Team') },
     { href: '#contact', label: t('যোগাযোগ', 'Contact') },
   ];

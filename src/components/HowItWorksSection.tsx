@@ -13,18 +13,18 @@ const HowItWorksSection = () => {
     },
     {
       icon: Search,
-      title: t('প্রপার্টি নির্বাচন', 'Choose a property'),
-      desc: t('যাচাইকৃত প্রপার্টির তালিকা থেকে বেছে নিন।', 'Pick from our verified shortlist.'),
+      title: t('পরিকল্পনা', 'Get a plan'),
+      desc: t('প্রপার্টি, লিজ, স্বর্ণ বা কমোডিটি: সঠিক পথ বেছে নিন।', 'Property, lease, gold or commodities.'),
     },
     {
       icon: FileCheck2,
-      title: t('নিরাপদ ক্রয়', 'Secure purchase'),
-      desc: t('আইনি যাচাই ও কাগজপত্র আমরা সম্পন্ন করি।', 'We handle legal checks and paperwork.'),
+      title: t('নিরাপদ বিনিয়োগ', 'Invest securely'),
+      desc: t('আইনি যাচাই ও কাগজপত্র আমরা সম্পন্ন করি।', 'We handle checks and paperwork.'),
     },
     {
       icon: KeyRound,
       title: t('আয় শুরু', 'Start earning'),
-      desc: t('আমরা ভাড়া ও রক্ষণাবেক্ষণ পরিচালনা করি।', 'We manage tenants and maintenance.'),
+      desc: t('আমরা ব্যবস্থাপনা ও আপডেট দিই।', 'We manage it and keep you updated.'),
     },
   ];
 
